@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "image": "assets/goats/goat-01.webp",
+    "minus": "assets/audio/track-01-minus.mp3",
+    "original": "assets/audio/track-01-original.mp3"
+  },
+  {
+    "id": 2,
+    "image": "assets/goats/goat-02.webp",
+    "minus": "assets/audio/track-02-minus.mp3",
+    "original": "assets/audio/track-02-original.mp3"
+  },
+  {
+    "id": 3,
+    "image": "assets/goats/goat-03.webp",
+    "minus": "assets/audio/track-03-minus.mp3",
+    "original": "assets/audio/track-03-original.mp3"
+  },
+  {
+    "id": 4,
+    "image": "assets/goats/goat-04.webp",
+    "minus": "assets/audio/track-04-minus.mp3",
+    "original": "assets/audio/track-04-original.mp3"
+  },
+  {
+    "id": 5,
+    "image": "assets/goats/goat-05.webp",
+    "minus": "assets/audio/track-05-minus.mp3",
+    "original": "assets/audio/track-05-original.mp3"
+  },
+  {
+    "id": 6,
+    "image": "assets/goats/goat-06.webp",
+    "minus": "assets/audio/track-06-minus.mp3",
+    "original": "assets/audio/track-06-original.mp3"
+  },
+  {
+    "id": 7,
+    "image": "assets/goats/goat-07.webp",
+    "minus": "assets/audio/track-07-minus.mp3",
+    "original": "assets/audio/track-07-original.mp3"
+  },
+  {
+    "id": 8,
+    "image": "assets/goats/goat-08.webp",
+    "minus": "assets/audio/track-08-minus.mp3",
+    "original": "assets/audio/track-08-original.mp3"
+  },
+  {
+    "id": 9,
+    "image": "assets/goats/goat-09.webp",
+    "minus": "assets/audio/track-09-minus.mp3",
+    "original": "assets/audio/track-09-original.mp3"
+  },
+  {
+    "id": 10,
+    "image": "assets/goats/goat-10.webp",
+    "minus": "assets/audio/track-10-minus.mp3",
+    "original": "assets/audio/track-10-original.mp3"
+  }
+]
